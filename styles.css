@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --Grey-900:#141414;
+    --Grey-800:#1F1F1F;
+    --Grey-700:#333333;
+    --Green:#C4F82A;
+    --White:#FFFFFF;
+
+
+    --spacing_500:2.5rem;  /*40px*/
+    --spacing_300:1.5rem;  /*24px;*/
+    --spacing_200:1rem;    /*16px;*/
+    --spasing_150:0.75rem;    /*12px;*/
+    --spasing_100:0.5rem;     /*8px;*/
+    --spacing_50:0.25rem;     /*4px;*/
+
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--Grey-900);
+    color: var(--White);
+    font-family: "Inter", sans-serif;
+}
+
+.flex_container {
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.center_container {
+    padding: var(--spacing_500);
+    width:90%;
+    max-width: 24rem;
+    text-align: center;
+    background-color: var(--Grey-800);
+    border-radius: var(--spasing_150);
+}
+
+
+.profile_pic {
+    margin: 0 auto;
+    width: 88px;
+    height: 88px;    
+    margin-bottom: var(--spacing_300);
+
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit:cover;    
+    border-radius: 50%;
+}
+
+
+
+.name_location h1 {
+    font-weight:500;
+    font-size: var(--spacing_300);
+    line-height: 150%;
+    letter-spacing: 0px;
+    margin: 0;
+    margin-bottom: var(--spacing_50);
+}
+
+.name_location p {
+    margin: 0;
+    color: var(--Green);
+    font-weight:700;
+    font-size: 0.875rem;
+}
+
+.bio {
+    margin:var(--spacing_300) 0;
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 150%;
+}
+
+
+
+
+.links a {
+    background-color: var(--Grey-700);
+    display: block;
+    color: var(--White);
+    text-decoration: none;
+    padding: var(--spasing_150);
+    border-radius: var(--spasing_100);
+    
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 150%;
+}
+
+    
+@media screen and ( min-width:30rem) {
+   .links a:hover {
+    background-color: var(--Green);
+    color: var(--Grey-900);
+    cursor:pointer;
+} 
+
+}
+
+.links a:focus-visible {
+    background-color: var(--Green);
+    color: var(--Grey-900);
+}
+
+
+.links a:active {
+    color:red;
+}
+
+
+.links a + a {
+    margin-top:var(--spacing_200);
+}
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 50vw;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center;
+   
+}
+
+.attribution a { 
+    color: white; 
+}
